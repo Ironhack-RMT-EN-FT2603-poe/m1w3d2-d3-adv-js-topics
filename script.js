@@ -93,3 +93,5 @@ const myTopThreeFavouriteBooks = ["Discworld", "Dragonlance", "Dresden Files"]
 let [ book1, book2, book3 ] = myTopThreeFavouriteBooks
 
 console.log(`My top favourite books ever are: ${book1}, ${book2} and ${book3}`)
+
+// another line of code
